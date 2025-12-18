@@ -1,0 +1,1 @@
+const menu = "absolute top-14 w-full left-0 bg-sky-700 divide-blue-950 divide-y-2 md:static md:w-auto md:bg-blue-950 md:divide-y-0 md:space-x-4 md:flex-row hidden";
